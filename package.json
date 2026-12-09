@@ -28,7 +28,7 @@
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "server-only": "0.0.1",
-    "viem": "2.57.3"
+    "viem": "2.58.10"
   },
   "devDependencies": {
     "@foundry-rs/anvil": "1.7.1",
